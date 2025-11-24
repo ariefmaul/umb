@@ -1,0 +1,12 @@
+Array
+(
+    [action] => submit_absen
+    [latitude] => -7.3752467
+    [longitude] => 108.2337691
+    [lokasi_otomatis_diluar] => true
+    [status_absen] => dinasDiluar
+    [deskripsi_tugas] => Bla bla bla
+    [nomor_surat] => 0987
+    [manual_time] => 12:20
+    [is_draft] => false
+)

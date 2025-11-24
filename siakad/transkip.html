@@ -1,0 +1,120 @@
+<h3 style="text-align:center">Transkrip Akademik</h3>
+<table  cellpadding="5" cellspacing="0">
+    <tr>
+        <td>Nama</td>
+        <td>: SILMI MUHAMMAD MAULANA RIDWAN</td>
+    </tr>
+    <tr>
+        <td>NIK</td>
+        <td>: 19060035</td>
+    </tr>
+    <tr>
+        <td>Tempat, Tanggal Lahir</td>
+        <td>: Tasikmalaya, 21 April 2007</td>
+    </tr>
+    <tr>
+        <td>Nomor Induk Mahasiswa</td>
+        <td>: 1238061505972</td>
+    </tr>
+    <tr>
+        <td>Fakultas</td>
+        <td>: Teknik</td>
+    </tr>
+    <tr>
+        <td>Prodi</td>
+        <td>: Teknik Informatika</td>
+    </tr>
+    <tr>
+        <td>Program Studi</td>
+        <td>: Teknik Informatika</td>
+    </tr>
+    <tr>
+        <td>Status Akreditasi Program Studi</td>
+        <td>: Terakreditasi BAN-PT</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td> Nomor 123456776543234</td>
+    </tr>
+    <tr>
+        <td>Tanggal Lulus</td>
+        <td>: 15 Mei 2025</td>
+    </tr>
+</table>
+<br>
+<style>
+    .transkrip-container {
+        display: flex;
+        gap: 20px;
+    }
+    .transkrip-table {
+        width: 49%;
+        font-size: 11px;
+        border-collapse: collapse;
+    }
+    .transkrip-table th, .transkrip-table td {
+        border: 1px solid #000;
+        padding: 4px;
+        text-align: center;
+    }
+</style>
+
+<div class="transkrip-container">
+    <!-- Kolom Kiri -->
+    <table class="transkrip-table">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Kode</th>
+                <th>Mata Kuliah</th>
+                <th>SKS</th>
+                <th>Huruf</th>
+                <th>Angka</th>
+                <th>Mutu</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Loop data 1–27 -->
+            <?php for ($i = 1; $i <= 27; $i++): ?>
+            <tr>
+                <td><?= $i ?></td>
+                <td>11<?= $i ?></td>
+                <td>Mata Kuliah <?= $i ?></td>
+                <td>2</td>
+                <td>B</td>
+                <td>3</td>
+                <td>6</td>
+            </tr>
+            <?php endfor; ?>
+        </tbody>
+    </table>
+
+    <!-- Kolom Kanan -->
+    <table class="transkrip-table">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Kode</th>
+                <th>Mata Kuliah</th>
+                <th>SKS</th>
+                <th>Huruf</th>
+                <th>Angka</th>
+                <th>Mutu</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Loop data 28+ -->
+            <?php for ($i = 28; $i <= 40; $i++): ?>
+            <tr>
+                <td><?= $i ?></td>
+                <td>11<?= $i ?></td>
+                <td>Mata Kuliah <?= $i ?></td>
+                <td>2</td>
+                <td>B</td>
+                <td>3</td>
+                <td>6</td>
+            </tr>
+            <?php endfor; ?>
+        </tbody>
+    </table>
+</div>

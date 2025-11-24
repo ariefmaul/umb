@@ -1,0 +1,23 @@
+Array
+(
+    [selfie] => Array
+        (
+            [name] => 17537664119088422616550553271699.jpg
+            [full_path] => 17537664119088422616550553271699.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php23D1.tmp
+            [error] => 0
+            [size] => 4085089
+        )
+
+    [upload_surat_dinas] => Array
+        (
+            [name] => Surat permohonan keputusan.pdf
+            [full_path] => Surat permohonan keputusan.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php4C39.tmp
+            [error] => 0
+            [size] => 224358
+        )
+
+)

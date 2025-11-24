@@ -1,0 +1,11 @@
+{
+    "name": "ariefmaulanarizki/siakad",
+    "autoload": {
+        "psr-4": {
+            "Ariefmaulanarizki\\Siakad\\": "src/"
+        }
+    },
+    "require": {
+        "stichoza/google-translate-php": "^5.3"
+    }
+}
